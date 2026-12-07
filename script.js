@@ -13,7 +13,7 @@ L.tileLayer(
     }
 ).addTo(map);
 
-// Audio (Double-check that your filename matches: 'I ve' vs 'I\'ve')
+// Audio 
 const song = new Audio('audio/Johnny_Cash-I ve_Been_Everywhere.mp3');
 
 let markers = [];
@@ -21,14 +21,14 @@ let routeCoords = [];
 let activeMarker = null;
 let currentIndex = -1;
 
-// Helper to format seconds into M:SS
+//  format seconds into M:SS
 function formatTime(seconds) {
     const mins = Math.floor(seconds / 60);
     const secs = Math.floor(seconds % 60);
     return `${mins}:${secs < 10 ? '0' + secs : secs}`;
 }
 
-// Helper to build popup HTML with all data fields
+// popup HTML with all data fields
 function createPopupContent(place, index) {
     return `
         <div class="place-popup">
@@ -54,8 +54,8 @@ places.forEach((place, index) => {
 
 // Draw route
 const route = L.polyline(routeCoords, {
-    color: "blue",
-    weight: 3
+    color: "gray",
+    weight: 2
 }).addTo(map);
 
 // Fit map to route
