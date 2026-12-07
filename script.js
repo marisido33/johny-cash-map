@@ -55,7 +55,7 @@ places.forEach((place, index) => {
 // Draw route
 const route = L.polyline(routeCoords, {
     color: "gray",
-    weight: 3
+    weight: 2
 }).addTo(map);
 
 // Fit map to route
