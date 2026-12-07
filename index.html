@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I've Been Everywhere Map</title>
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="titleHeader">
+    <img id="titleImg" src="images/image.jpg" alt="Johnny Cash">
+    <h1>Johnny Cash - I've Been Everywhere</h1>
+</header>
+
+<div id="controls">
+    
+    <button id="playBtn">▶ Play</button>
+    <button id="pauseBtn">⏸ Pause</button>
+    <button id="resetBtn">⏮ Reset</button>
+    
+</div>
+
+
+<div id="songControls">
+    <input type="range" id="seekBar" value="0" min="0" max="100">
+    <span id="timeDisplay">0:00</span>
+</div>
+
+<div id="map"></div>
+
+<div id="info">
+    <h2 id="placeName">Waiting...</h2>
+    <p id="placeNumber">Place №0</p>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+</body>
+</html>

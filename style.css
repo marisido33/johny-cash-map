@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+}
+
+#titleHeader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 10px;
+}
+
+#titleImg {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#titleHeader h1 {
+    margin: 0;
+    padding: 0;
+}
+
+#controls {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#songControls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 0 auto 12px;
+    width: 80%;
+    max-width: 700px;
+}
+
+#seekBar {
+    flex: 1;
+    cursor: pointer;
+}
+
+#timeDisplay {
+    font-variant-numeric: tabular-nums;
+    font-weight: bold;
+    min-width: 45px;
+}
+
+#map {
+    height: 70vh;
+    width: 100%;
+}
+
+#info {
+    text-align: center;
+    padding: 15px;
+    background: white;
+}
+
+.place-popup h3 {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+}
+
+.place-popup p {
+    margin: 3px 0;
+    font-size: 13px;
+}
